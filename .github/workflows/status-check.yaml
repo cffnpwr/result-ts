@@ -14,7 +14,7 @@ concurrency:
 permissions: {}
 jobs:
   status-check:
-    uses: cffnpwr/actions/.github/workflows/status-check.yaml@8b4a2f39dd632b8da352ce5ccf1d276dfa989b97 # main
+    uses: cffnpwr/actions/.github/workflows/status-check.yaml@c07975fadcff2910296d6964a13881e5666a67b5 # main
     permissions:
       contents: read
       actions: read
