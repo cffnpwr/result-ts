@@ -1,7 +1,7 @@
 [tools]
 bun = "1.5.0"
 node = "26.15.1"
-pnpm = "11.29.1"
+pnpm = "12.31.0"
 deno = "2.9.10"
 "aqua:numtide/treefmt" = "2.6.0"
 yamlfmt = "0.21.0"
